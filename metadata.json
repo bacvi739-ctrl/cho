@@ -1,0 +1,6 @@
+{
+  "name": "Thiết Giáp Chí — Bách Khoa Xe Tăng Chủ Lực & Anh Hùng Dân Tộc",
+  "description": "Hồ sơ bách khoa về các dòng xe tăng chiến đấu chủ lực hiện tại của các quốc gia, bao gồm biến thể, trọng lượng chiến đấu, cỡ nòng pháo chính, bản vẽ trắc diện và chân dung các anh hùng dân tộc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
